@@ -49,33 +49,26 @@ npm test
 ## Демонстрація роботи в Postman
 
 ### 401 Unauthorized: `GET /documents` без заголовків
+<img width="1077" height="557" alt="image" src="https://github.com/user-attachments/assets/c64b155e-3c4f-4358-9c47-51ebb74dceb0" />
 
-![401](docs/401.png)
+### 200 OK: `GET /documents` як user
+<img width="960" height="853" alt="image" src="https://github.com/user-attachments/assets/6628f349-fac1-4eba-8e10-bee559a661d0" />
 
-### 200 OK: `GET /documents` як user1
-
-![200 user](docs/200-user.png)
-
-### 403 Forbidden: `GET /employees` як user1
-
-![403](docs/403.png)
+### 403 Forbidden: `GET /employees` як user
+<img width="1042" height="652" alt="image" src="https://github.com/user-attachments/assets/b012fbf7-148e-42b4-8047-a51e24510910" />
 
 ### 200 OK: `GET /employees` як admin1
-
-![200 admin](docs/200-admin.png)
+<img width="1115" height="742" alt="image" src="https://github.com/user-attachments/assets/bef37200-bc8b-4174-a63a-ea3260f9a466" />
 
 ### 201 Created: `POST /documents`
-
-![201](docs/201.png)
+<img width="956" height="647" alt="image" src="https://github.com/user-attachments/assets/dcc0230f-7e89-426e-b0de-efde0015454c" />
 
 ### 400 Bad Request: `POST /documents` без title
-
-![400](docs/400.png)
+<img width="1086" height="625" alt="image" src="https://github.com/user-attachments/assets/6bb43839-e055-467b-a7f5-be204a20141e" />
 
 ### 204 No Content: `DELETE /documents/1`
-
-![204](docs/204.png)
+<img width="1117" height="527" alt="image" src="https://github.com/user-attachments/assets/8b9a66f5-c664-4529-a2eb-f7e1f9db762e" />
 
 ### 404 Not Found: `GET /non-existent`
+<img width="1092" height="851" alt="image" src="https://github.com/user-attachments/assets/f1226af0-2ee1-49de-8865-c3c149a3e214" />
 
-![404](docs/404.png)
